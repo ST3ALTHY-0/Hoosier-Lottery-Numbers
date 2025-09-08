@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoosier Lottery Numbers</title>
+</head>
+
+<body>
+    <h1>
+        Your Lottery Numbers
+    </h1>
+    <h3 class="heading">
+        <h2>For Loop Numbers</h2>
+        <div class="forLoop">
+        </div>
+
+        <h2>While Loop Numbers</h2>
+        <div class="whileLoop">
+        </div>
+
+    </h3>
+
+</body>
+
+<script>
+
+    const forLoop = document.querySelector('.forLoop');
+    const whileLoop = document.querySelector('.whileLoop');
+
+    let numberStr = "";
+
+    for (let i = 0; i < 6; i++) {
+        let randomNumber = Math.floor(Math.random() * 49) + 1;
+        numberStr += `${randomNumber}<br>`;
+    }
+
+    forLoop.innerHTML = numberStr;
+
+
+    let j = 0;
+    let whileNumberStr = "";
+
+    while (j < 6) {
+        let randomNumber = Math.floor(Math.random() * 49) + 1;
+        whileNumberStr += `${randomNumber}<br>`;
+        j++;
+    }
+
+    whileLoop.innerHTML = whileNumberStr;
+
+</script>
+
+</html>
